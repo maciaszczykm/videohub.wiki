@@ -1,1 +1,1 @@
-![Technologies used](http://i.imgur.com/qNREW3I.gif)
+![Technologies used](http://i.imgur.com/ut6TAy0.gif)
